@@ -12,6 +12,7 @@ venv/
 
 # 수집 API 응답 캐시 (재실행 시 중복 요청 방지용 임시 파일)
 .cache/
+.collector_cache/
 
 # 로그
 *.log
